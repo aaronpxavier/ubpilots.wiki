@@ -2,7 +2,6 @@ Arun Mavumkal - Full Stack Developer. Will also be reviewing submitted code.
 Will be responsible for: 
 
 1. User Authentication - express endpoints for user auth, angular services to request authentication.
-
 2. 
 
 Derrick Dela Cruz - Full Stack Developer.
