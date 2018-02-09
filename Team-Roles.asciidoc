@@ -2,7 +2,16 @@ Arun Mavumkal - Full Stack Developer. Will also be reviewing submitted code.
 Will be responsible for: 
 
 1. User Authentication - express endpoints for user auth, angular services to request authentication.
+2. Implement admin features that will allow admin users to validate user submissions. 
 
-Derrick Dela Cruz - Full Stack Developer. Will implement user sign up page. And create backend endpoints for user signup. 
+Derrick Dela Cruz - Full Stack Developer. 
+Will be responsible for: 
 
-Felipe Canales - Full Stack Developer.
+1. Will implement user sign up page. 
+2. create backend endpoints for user signup. 
+
+Felipe Canales - Full Stack Developer. 
+Will be responsible for: 
+
+1. Front end html table that will be dynamically loaded based on data from backend api. 
+2. Implement backend endpoints for table queries. 
