@@ -8,7 +8,7 @@ Derrick Dela Cruz - Full Stack Developer.
 Will be responsible for: 
 
 1. Will implement user sign up page. 
-2. create backend endpoints for user signup. 
+2. Create backend endpoints for user signup. 
 
 Felipe Canales - Full Stack Developer. 
 Will be responsible for: 
