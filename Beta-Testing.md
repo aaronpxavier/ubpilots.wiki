@@ -4,8 +4,7 @@ my mouse(scrolling down with the wheel scroll) or trackpad(using two fingers and
 the dark blue area of the website and see the words "Location" and "Contact".
 
 **Use Case 2**
-As an admin I will be able to edit logbook data by clicking on the edit button on the top left of the web page, then clicking on the form text field of what I want to edit and begin typing using my keyboard. Afterwards,  
-I will scroll down until I see the green button with the words "submit" on it and click it.
+As an admin, I will be able to edit data in the logbook by clicking on the button labeled "Pilot Logs" (without quotations) on the top left of the web page, I will then click on the button labeled "edit"(without quotations) on the top left of the web page. After clicking on the edit button, I will click on the text field that I want to edit and begin typing the data that I want enter. Once I am done entering the data, I will either click on another text field and edit it or scroll down (using my touchpad, mouse, or the scroll bar on the right, or left, of my screen) until I see a green button label "submit"(without quotations), then clicking on that button.
 
 **Use Case 3**
 As an active member I will be able to log into my account by clicking on the "login" button on the top right of the web page on the green part of the webpage, then I will enter my username and password and click on the "submit" button, then I will click on the "new" button on the top left of the web page and edit the form text fields with the information that is labeled on the left of the text fields then I will scroll down until I see the green "submit" button and click it.
@@ -14,7 +13,7 @@ As an active member I will be able to log into my account by clicking on the "lo
 _Target:_
 The target is to test the process of logging into an already existing account and using the logbook service to input a flight log.
 
-_Testing Procedure: _
+_Testing Procedure:_
 On the UB Pilots Web app (https://ubpilots.fltprep.com/), locate the login button on the top right of the website. This will appear on the green section of the page in white letters.
 	
 On the login page, enter your username and password, then click on the black "submit" button.
@@ -26,18 +25,18 @@ After following the testing procedure, you should now see your flight log on the
 
 
 **Use Case 4**
-As a new member of the club I will be able to sign up and use the logbook feature by clicking on the login button on the top right of the webpage, in the green colored area, then I will click on the green "signup" button. After clicking on the signup button, I will see five(5) text fields that I will need to fill out with the information that is needed on the left of the text field. After filling out the text fields, I will be able to click on the blue button that says "Join Us!".
+As a new member of the club, I will be able to sign up by clicking on the button with four(4) horizontal(ex. -) lines stacked on top of one another on the top right of the webpage. I will then click on the words "login" (without quotations) on the top right of the webpage, then I will click on the green button labeled "signup"(without quotations). After clicking on the signup button, I will see five(5) labeled text fields that I will click on and begin typing the data that was asked for in the text field. When I am done writing the data for one text field, I will click on the next text field and type the data that is needed; I will repeat this process for all text fields. Once I am done typing the data that is needed for all five(5) text fields, I will click on the blue button that is labeled "Join Us!" (without quotations). 
 
 **Testing Procedure for Case 4**
 _Target:_
 The target is to test the process of signing up for an account when the user does not already have one.
 
 _Testing Procedure:_
-On the UB Pilots Web app (https://ubpilots.fltprep.com/), locate the login button on the top right of the website in the green area, it will say "Login" in white letters. 
-After clicking on the login button, click on the green sign up button that says "sign up". 
-On the signup page, text fields should pop up with needed information on written on the left side of them. 
+On the UB Pilots Web app (https://ubpilots.fltprep.com/), locate the dropdown menu button on the top right of the website, it will have four (4) horizontal (-) lines stacked on top of each other. After clicking the menu button, click on the word "Login"(without quotations) in white letters. 
+After clicking on the login button, click on the green button that is label "signup" (without quotations).
+On the signup page, text fields should pop up labeled with needed information. 
 Fill in the text fields and click on the blue "Join Us!" button. 
 A "Sign up is successful" text will appear.
 	
 _Expected Outcome:_
-After following the texting procedure, you should now be able to log into your account with the username/email and password you used to sign up with. You will also be able to see the logbook and add a flight log.
+After following the texting procedure, you should now be able to log into your account with the username/email and password you used to sign up with.
