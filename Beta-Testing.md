@@ -21,7 +21,7 @@ On the login page, enter your username and password, then click on the black "su
 On the logbook page, click on the "new" button on the top left of the page. Afterwards, text fields should pop up with needed information on written on the left side of them. Fill in the text fields and click on the green "submit" button. 
 
 _Expected Outcome:_ <br />
-After following the testing procedure, you should now see your flight log on the logbook.
+After following the testing procedure, you should now see your flight log on the logbook. (UPDATED: NEW LOGS NOW HAVE TO BE CONFIRMED BY ADMINS. ONCE AN ADMIN APPROVES YOUR LOG, IT WILL APPEAR IN THE LOGBOOK)
 
 
 **Use Case 4** <br />
@@ -40,3 +40,9 @@ A "Sign up is successful" text will appear.
 	
 _Expected Outcome:_ <br />
 After following the texting procedure, you should now be able to log into your account with the username/email and password you used to sign up with.
+
+
+UPDATES SINCE RELEASE:
+
+ADMINS NOW  HAVE TO CONFIRM A USERS LOG. ONCE CONFIRMED, THE LOG WILL SHOW IN THE LOGBOOK.
+"NEW" BUTTON HAS BEEN CHANGED TO A "+" BUTTON.
